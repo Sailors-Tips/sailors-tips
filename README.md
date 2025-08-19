@@ -1,2 +1,8 @@
-# sailors-tips
-Sailors.tips helps skippers choose the next stop: marina reviews, facilities, prices, VHF/contacts and an interactive sailing map
+# Sailors.tips
+
+Marina reviews & sailing routes — by sailors, for sailors.
+
+**Website:** https://sailors.tips  
+**Sailing Map:** https://sailors.tips/map
+
+We help skippers choose the next stop: facilities, VHF/contacts, prices (where available) and community reviews.
